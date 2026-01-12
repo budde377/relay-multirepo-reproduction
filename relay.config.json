@@ -1,16 +1,21 @@
 {
   "projects": {
     "a": {
-      "schema": "./schema.graphql",
+      "schema": "./c/schema.graphql",
       "language": "typescript"
     },
     "b": {
-      "schema": "./schema.graphql",
+      "schema": "./c/schema.graphql",
+      "language": "typescript"
+    },
+    "c": {
+      "schema": "./c/schema.graphql",
       "language": "typescript"
     }
   },
   "sources": {
     "a": "a",
-    "b": "b"
+    "b": "b",
+    "c": "c"
   }
 }
