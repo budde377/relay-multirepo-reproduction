@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "a": {
+      "schema": "./schema.graphql",
+      "language": "typescript"
+    },
+    "b": {
+      "schema": "./schema.graphql",
+      "language": "typescript"
+    }
+  },
+  "sources": {
+    "a": "a",
+    "b": "b"
+  }
+}

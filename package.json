@@ -1,0 +1,14 @@
+{
+  "packageManager": "yarn@4.5.0",
+  "devDependencies": {
+    "@types/react-relay": "^18.2.1",
+    "relay-compiler": "^20.1.1"
+  },
+  "workspaces": [
+    "a",
+    "b"
+  ],
+  "scripts": {
+    "relay": "relay-compiler"
+  }
+}
